@@ -1,16 +1,58 @@
-# React + Vite
+Mzansi Builds 🇿🇦
+Mzansi Builds is a "Build in Public" platform designed for South African developers to showcase their projects, collaborate with peers, and celebrate milestones. This application was developed for the Derivco Code Skills Quest 2026.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+Account Management: Developers can create and manage unique profiles (authenticated via local session management).
 
-Currently, two official plugins are available:
+Project Tracking: Create new project entries including current stage, tags, and specific support requirements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Live Collaboration Feed: A real-time unified feed showing community progress. Users can comment or "raise a hand" to request collaboration.
 
-## React Compiler
+Milestone Updates: Owners can continuously update project progress with achieved milestones.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The Celebration Wall: A high-contrast "Wall of Fame" where completed projects are automatically featured to inspire the community.
 
-## Expanding the ESLint configuration
+🎨 Design Theme
+The application follows a sleek, modern aesthetic using a high-contrast palette:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Primary: Green (Growth & Innovation)
+
+Secondary: White (Clarity)
+
+Background: Black (Professionalism)
+
+🛠️ Tech Stack
+Frontend: React.js (Vite)
+
+Styling: Vanilla CSS-in-JS (Optimized for zero-dependency styling)
+
+Backend Engine: Custom Local-First Storage Architecture
+
+State Management: React Hooks (useState, useEffect, useCallback)
+
+🏃‍♂️ Getting Started
+Prerequisites
+Ensure you have Node.js installed.
+
+Installation & Setup
+Clone the repository:
+git clone https://github.com/TiaReanka/Mzansi-Builds---Derivco-Code-Skills-Quest-2026.git
+
+Navigate into the project folder:
+cd mzansibuilds
+
+Install dependencies:
+npm install
+
+Running the App
+To launch the development environment, run the following command in your terminal:
+npm run dev
+
+Note: The application is configured to automatically open in your default browser once the server starts.
+
+📬 Contact
+Developer: Tia Reanka Naidoo
+
+Submission: Derivco Code Skills Quest 2026
+
+Repository: https://github.com/TiaReanka/Mzansi-Builds---Derivco-Code-Skills-Quest-2026.git
